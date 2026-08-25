@@ -1,21 +1,11 @@
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="45" alt="Waving Hand" />
-  <h2><b>Hey there, I'm Prahlad</b></h2>
+<div align="center"> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=26&duration=2600&pause=800&color=4FFFB0&center=true&vCenter=true&width=820&height=50&lines=Hey%2C+I'm+Prahlad+%F0%9F%97%BF;I+don't+chase+bugs.+They+come+to+me.;Wrote+at+3AM.+Reviewed+never.+Shipped+twice.;It+works+in+prod.+Do+not+ask+how.+%F0%9F%9A%80" alt="Prahlad" /> <p> <img src="https://img.shields.io/badge/Grindset-Sigma-4FFFB0?style=for-the-badge&logo=github&logoColor=black" alt="Sigma" /> <img src="https://img.shields.io/badge/Bugs-Skill_Issue-0D1117?style=for-the-badge&logo=bugatti&logoColor=4FFFB0" alt="Bugs" /> <img src="https://img.shields.io/badge/Sleep-Deprecated-4FFFB0?style=for-the-badge&logo=insomnia&logoColor=black" alt="Sleep" /> </p> </div>
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=4FFFB0&background=00000000&center=true&vCenter=true&multiline=false&width=900&height=60&lines=Building+some+random+shits+%7B%7D;Coding+nonsense+with+suspicious+confidence+😏+%3C%2F%3E;...but+it+somehow+works+in+production+🚀;" alt="Typing SVG" />
+$ whoami
+> ships code with suspicious confidence. somehow it holds.
 
-  <p><i>Embracing the chaos • Delivering the code</i></p>
+$ git commit -m "small fix"
+> 47 files changed, 1204 insertions(+), 3 regrets(-)
 
-  <p>
-    <img src="https://img.shields.io/badge/Commit_Consistency-High-4FFFB0?style=for-the-badge&logo=github&logoColor=black" alt="Consistency" />
-    <img src="https://img.shields.io/badge/Issue_Ownership-Strong-4FFFB0?style=for-the-badge&logo=target&logoColor=black" alt="Ownership" />
-    <img src="https://img.shields.io/badge/Code_Reviews-Active-4FFFB0?style=for-the-badge&logo=gitpullrequest&logoColor=black" alt="Reviews" />
-  </p>
-</div>
-
----
-
-### ⚡ Quick Logic
-- **Consistency:** My contribution graph stays green so you don't have to worry.
-- **Ownership:** I don't just close issues; I hunt them down to the root cause.
-- **Quality:** If it’s in the PR, I’m actively reviewing it to make it better.
+$ npm run build
+> ✔ works on my machine
+> ✖ works on yours   (skill issue)
