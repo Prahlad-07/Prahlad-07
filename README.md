@@ -1,13 +1,21 @@
- <div align="center">
+<p align="center">
+  <img src="./prahlad.svg" width="100%" alt="Hey, I’m Prahlad. Backend engineer focused on distributed systems and problem solving. 4,000+ problems solved." />
+</p>
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=3000&pause=1000&color=4FFFB0&center=true&vCenter=true&width=850&height=55&lines=Hey%2C+I'm+Prahlad+%F0%9F%91%8B;Building+something+that+truly+matters.;Turning+coffee+into+code.;Solving+problems%2C+one+commit+at+a+time.;Competitive+programmer.+Backend+engineer+in+the+making." alt="Typing SVG" />
+<p align="center">
+  <a href="https://leetcode.com/u/Prahlad_07/"><strong>LeetCode</strong></a> · <strong>Top 1% finish</strong> · 149th of 31,354<br />
+  <a href="https://codeforces.com/profile/CenterNewHero"><strong>Codeforces</strong></a> · <strong>Expert</strong> · Peak rating 1,680
+</p>
 
-  <br/>
 
-  <img src="https://komarev.com/ghpvc/?username=Prahlad-07&label=PROFILE+VIEWS&color=4FFFB0&style=flat-square" alt="Profile Views" />
 
-  <br/><br/>
-
-  **Building something that truly matters.**
-
-</div>
+<p align="center">
+  <a href="https://github.com/Prahlad-07/dispatchflow/blob/main/docs/HLD.md">Architecture</a>
+  ·
+  <a href="https://github.com/Prahlad-07/CSES_Solutions">CSES</a>
+  ·
+  <a href="https://github.com/Prahlad-07?tab=repositories">Repositories</a>
+</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Prahlad-07&amp;label=Profile%20views&amp;color=08765F&amp;style=flat-square" alt="Profile views" />
+</p>
